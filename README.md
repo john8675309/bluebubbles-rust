@@ -212,7 +212,7 @@ cargo fmt --all -- --check
 
 On machines where `/usr/bin/cargo` is older than the rustup toolchain, use
 `~/.cargo/bin/cargo` for these commands. `Cargo.lock` pins the dependency set.
-The supplied build was compiled with Rust 1.98 on x86_64 Linux.
+The v0.2.0 packages were compiled with Rust 1.99.1 on Debian 13 (amd64).
 
 ## Packaging
 
@@ -222,7 +222,7 @@ bash packaging/package.sh
 
 Creates a `.tar.gz` with the executable, icon, desktop entry, and documentation.
 When `dpkg-deb` is available, also creates a Debian package. Install that with
-`sudo apt install ./dist/bluebubbles-linux_0.1.0_amd64.deb` on compatible Debian/Ubuntu
+`sudo apt install ./dist/bluebubbles-linux_0.2.0_amd64.deb` on compatible Debian/Ubuntu
 systems, or run the archive's executable directly. Installation is optional.
 Packages require the build host's glibc version or newer as recorded in the
 Debian metadata; these are not universal static binaries.

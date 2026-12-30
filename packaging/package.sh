@@ -4,7 +4,7 @@ cd -- "$(dirname -- "$0")/.."
 
 binary=target/release/bluebubbles-linux
 test -x "$binary" || { echo 'Run cargo build --release --locked first.' >&2; exit 1; }
-version=0.1.0
+version=0.2.0
 architecture=$(uname -m)
 name="bluebubbles-linux-${version}-${architecture}"
 stage=$(mktemp -d)
